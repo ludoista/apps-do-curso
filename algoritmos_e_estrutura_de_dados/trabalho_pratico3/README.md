@@ -19,7 +19,7 @@ Output: [1,3]
 
 Constraints:
 
-    The number of nodes in the tree will be in the range [0, 104].
-    -231 <= Node.val <= 231 - 1
+    The number of nodes in the tree will be in the range [0, 10⁴].
+    -2³¹ <= Node.val <= 2³¹ - 1
 
  
