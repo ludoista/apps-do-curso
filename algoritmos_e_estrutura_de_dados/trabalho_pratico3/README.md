@@ -1,11 +1,6 @@
 # FILIPE DE MELO PEREIRA
 
 ## 515. Find Largest Value in Each Tree Row
-Solved
-Medium
-Topics
-premium lock iconCompanies
-
 Given the root of a binary tree, return an array of the largest value in each row of the tree (0-indexed).
 
  
