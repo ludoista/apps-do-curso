@@ -23,5 +23,5 @@ Output: "9534330"
 Constraints:
 
     1 <= nums.length <= 100
-    0 <= nums[i] <= 109
+    0 <= nums[i] <= 10⁹
 
